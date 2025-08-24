@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>10 Love Chemical Reactions of Heartbreak</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .reaction-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .reaction-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .emoji {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .number {
+            font-size: 1.2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .reaction-title {
+            font-size: 0.9rem;
+            opacity: 0.9;
+        }
+
+        .summary-section {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .summary-section:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .summary-emoji {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .speaking-indicator {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #333;
+            padding: 10px 15px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 1000;
+        }
+
+        .speaking-indicator.active {
+            opacity: 1;
+        }
+
+        @media (max-width: 600px) {
+            .reaction-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="speaking-indicator">🎤 Speaking...</div>
+    
+    <div class="container">
+        <h1>10 Love Chemical Reactions of Heartbreak</h1>
+        
+        <div class="reaction-grid">
+            <!-- Reaction 1 -->
+            <div class="reaction-card" data-reaction="1">
+                <span class="emoji">💔</span>
+                <div class="number">1</div>
+                <div class="reaction-title">Endorphin Withdrawal</div>
+            </div>
+            
+            <!-- Reaction 2 -->
+            <div class="reaction-card" data-reaction="2">
+                <span class="emoji">🧪</span>
+                <div class="number">2</div>
+                <div class="reaction-title">Cortisol Overload</div>
+            </div>
+            
+            <!-- Reaction 3 -->
+            <div class="reaction-card" data-reaction="3">
+                <span class="emoji">💊</span>
+                <div class="number">3</div>
+                <div class="reaction-title">Serotonin Depletion</div>
+            </div>
+            
+            <!-- Reaction 4 -->
+            <div class="reaction-card" data-reaction="4">
+                <span class="emoji">⚗️</span>
+                <div class="number">4</div>
+                <div class="reaction-title">Oxytocin Detox</div>
+            </div>
+            
+            <!-- Reaction 5 -->
+            <div class="reaction-card" data-reaction="5">
+                <span class="emoji">🌱</span>
+                <div class="number">5</div>
+                <div class="reaction-title">Neuroplasticity Reset</div>
+            </div>
+            
+            <!-- Reaction 6 -->
+            <div class="reaction-card" data-reaction="6">
+                <span class="emoji">🧬</span>
+                <div class="number">6</div>
+                <div class="reaction-title">Dopamine Receptor Repair</div>
+            </div>
+            
+            <!-- Reaction 7 -->
+            <div class="reaction-card" data-reaction="7">
+                <span class="emoji">🔥</span>
+                <div class="number">7</div>
+                <div class="reaction-title">Inflammation Reduction</div>
+            </div>
+            
+            <!-- Reaction 8 -->
+            <div class="reaction-card" data-reaction="8">
+                <span class="emoji">🧠</span>
+                <div class="number">8</div>
+                <div class="reaction-title">Amygdala Calmness</div>
+            </div>
+            
+            <!-- Reaction 9 -->
+            <div class="reaction-card" data-reaction="9">
+                <span class="emoji">⚡</span>
+                <div class="number">9</div>
+                <div class="reaction-title">Energy Restoration</div>
+            </div>
+            
+            <!-- Reaction 10 -->
+            <div class="reaction-card" data-reaction="10">
+                <span class="emoji">✨</span>
+                <div class="number">10</div>
+                <div class="reaction-title">Resilience Synthesis</div>
+            </div>
+        </div>
+        
+        <div class="summary-section" id="summary">
+            <span class="summary-emoji">📜</span>
+            <h2>Chemical Summary</h2>
+            <p>Your heartbreak is transforming you into a stronger version of yourself.</p>
+        </div>
+    </div>
+
+    <script>
+        // Text content for each reaction
+        const reactionTexts = {
+            1: "Endorphin Withdrawal - Your brain is adjusting to lower levels of feel-good chemicals. This is temporary!",
+            2: "Cortisol Overload - Stress hormones are high now, but they'll normalize as you heal.",
+            3: "Serotonin Depletion - That sadness you feel? It's your brain recalibrating neurotransmitter levels.",
+            4: "Oxytocin Detox - The bonding hormone leaves your system, making room for new connections later.",
+            5: "Neuroplasticity Reset - Your brain is rewiring itself, creating new neural pathways away from pain.",
+            6: "Dopamine Receptor Repair - Those reward centers in your brain are healing from overstimulation.",
+            7: "Inflammation Reduction - Emotional stress causes physical inflammation that's now subsiding.",
+            8: "Amygdala Calmness - The fear center of your brain is returning to normal activity levels.",
+            9: "Energy Restoration - As cortisol decreases, your natural energy levels begin to rebound.",
+            10: "Resilience Synthesis - You're building emotional antibodies that will protect you in future relationships."
+        };
+
+        // Initialize speech synthesis
+        let voices = [];
+        let speakingIndicator = document.querySelector('.speaking-indicator');
+
+        // Load available voices
+        function loadVoices() {
+            voices = window.speechSynthesis.getVoices();
+        }
+
+        // Speak text with selected voice
+        function speak(text) {
+            if ('speechSynthesis' in window) {
+                // Cancel any ongoing speech
+                window.speechSynthesis.cancel();
+                
+                // Create utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Select a nice female voice if available
+                const femaleVoice = voices.find(voice => 
+                    voice.name.includes('Female') || 
+                    voice.name.includes('Woman') ||
+                    voice.lang === 'en-US'
+                ) || voices[0];
+                
+                utterance.voice = femaleVoice;
+                utterance.rate = 0.9;
+                utterance.pitch = 1.0;
+                
+                // Show speaking indicator
+                speakingIndicator.classList.add('active');
+                
+                // Hide indicator when done
+                utterance.onend = () => {
+                    setTimeout(() => {
+                        speakingIndicator.classList.remove('active');
+                    }, 500);
+                };
+                
+                // Start speaking
+                window.speechSynthesis.speak(utterance);
+            } else {
+                alert("Sorry, your browser doesn't support text-to-speech.");
+            }
+        }
+
+        // Add click event listeners to reaction cards
+        document.querySelectorAll('.reaction-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const reactionNumber = card.dataset.reaction;
+                const textToSpeak = reactionTexts[reactionNumber];
+                speak(textToSpeak);
+            });
+        });
+
+        // Add click event listener to summary
+        document.getElementById('summary').addEventListener('click', () => {
+            const summaryText = "Chemical Summary: Your heartbreak is transforming you into a stronger version of yourself. Each painful reaction is actually your body's way of rebuilding and preparing you for healthier love in the future.";
+            speak(summaryText);
+        });
+
+        // Load voices when available
+        if ('speechSynthesis' in window) {
+            window.speechSynthesis.onvoiceschanged = loadVoices;
+            loadVoices(); // Try immediately too
+        }
+    </script>
+</body>
+</html>
